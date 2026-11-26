@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Windows shutdown command explained: /s, /r, /h, /f, /t, /a and other options with ready examples.">
+  <title>Shutdown Command in Windows: All Options Explained | PC Sleep Timer</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌙</text></svg>">
+</head>
+<body>
+  <main class="site instruction">
+    <header class="hero">
+      <p class="eyebrow"><a href="../index.html">PC Sleep Timer</a></p>
+      <h1 class="page-title">Shutdown Command in Windows: All Options Explained</h1>
+      <p class="intro">The built-in <code>shutdown</code> command can turn off, restart, hibernate or log off your PC. Here is what each option does.</p>
+    </header>
+
+    <section class="steps">
+      <h2>HOW TO RUN IT</h2>
+      <p>Press <code>Win + R</code>, type the command and press Enter. You can also run it in Command Prompt or PowerShell. Administrator rights are not needed for the local PC.</p>
+
+      <h2>MAIN OPTIONS</h2>
+      <ul>
+        <li><code>/s</code> shuts down the PC.</li>
+        <li><code>/r</code> restarts the PC.</li>
+        <li><code>/h</code> hibernates the PC. It happens immediately and cannot be used with a delay.</li>
+        <li><code>/l</code> logs off the current user.</li>
+        <li><code>/p</code> turns off the PC immediately, without any warning or delay.</li>
+        <li><code>/a</code> cancels a pending shutdown or restart while the countdown is running.</li>
+      </ul>
+
+      <h2>TIME AND FORCE</h2>
+      <ul>
+        <li><code>/t 60</code> sets the delay in seconds. The default is 30 seconds, the maximum is 315360000 (10 years). <code>/t 0</code> means no delay.</li>
+        <li><code>/f</code> forces running programs to close without a warning. Unsaved data is lost. With a delay longer than zero, Windows applies this automatically.</li>
+        <li><code>/c "text"</code> adds a comment shown in the warning message.</li>
+      </ul>
+
+      <h2>RESTART OPTIONS</h2>
+      <ul>
+        <li><code>/r /o</code> restarts into the advanced boot menu (Windows 10 and 11), where you can open Safe Mode and recovery tools.</li>
+        <li><code>/fw</code> together with <code>/s</code> or <code>/r</code> makes the next start open the BIOS/UEFI setup. It works only on UEFI PCs.</li>
+        <li><code>/sg</code> and <code>/g</code> shut down or restart the PC and then reopen the programs registered for it (Windows 10 and 11).</li>
+        <li><code>/hybrid</code> together with <code>/s</code> shuts down using Fast Startup.</li>
+      </ul>
+
+      <h2>READY EXAMPLES</h2>
+      <p>Shut down in 30 minutes:</p>
+      <pre><code>shutdown /s /t 1800</code></pre>
+      <p>Shut down now and close all programs:</p>
+      <pre><code>shutdown /s /f /t 0</code></pre>
+      <p>Restart in 5 minutes:</p>
+      <pre><code>shutdown /r /t 300</code></pre>
+      <p>Restart into the advanced boot menu:</p>
+      <pre><code>shutdown /r /o /t 0</code></pre>
+      <p>Hibernate now:</p>
+      <pre><code>shutdown /h</code></pre>
+      <p>Cancel a pending shutdown:</p>
+      <pre><code>shutdown /a</code></pre>
+
+      <h2>WHAT IS MISSING</h2>
+      <p>There is no switch for sleep. Windows can do it only through other tools, and the <a href="../make/sleep-30.html">sleep timer</a> on this site uses one of them. If you need a visible countdown, <a href="../make/shutdown-30.html">make a shutdown timer</a> or read <a href="shutdown-timer-windows.html">How to set a shutdown timer in Windows</a>.</p>
+    </section>
+
+    <p class="back-link"><a href="../index.html">← Back to all timers</a></p>
+    <p class="kofi-note">Was this little tool useful? Buy my cat a treat on <a href="https://ko-fi.com/mountableweapon">Ko-fi ☕</a></p>
+
+    <footer class="site-footer">
+      <a href="../index.html">Home</a>
+      <a href="../about.html">Q&amp;A / About</a>
+      <a href="../terms.html">Terms of Use</a>
+      <a href="../privacy.html">Privacy Policy</a>
+      <a href="../contact.html">Contact</a>
+    </footer>
+  </main>
+</body>
+</html>

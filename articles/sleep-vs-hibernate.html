@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sleep or hibernate? The difference in speed, power use and safety of your work, and when to use each one.">
+  <title>Sleep vs Hibernate: Which One to Use | PC Sleep Timer</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌙</text></svg>">
+</head>
+<body>
+  <main class="site instruction">
+    <header class="hero">
+      <p class="eyebrow"><a href="../index.html">PC Sleep Timer</a></p>
+      <h1 class="page-title">Sleep vs Hibernate: Which One to Use</h1>
+      <p class="intro">Both save your open programs so you can continue later. They differ in speed, power use and what happens if the power is lost.</p>
+    </header>
+
+    <section class="steps">
+      <h2>SLEEP</h2>
+      <p>Sleep keeps your session in memory (RAM) and turns off most of the other parts of the PC. A small amount of power is still used to keep the memory alive.</p>
+      <ul>
+        <li>Wakes up in a few seconds.</li>
+        <li>Uses a little power the whole time.</li>
+        <li>If the power is cut (a desktop is unplugged, or a laptop battery runs out), anything unsaved is lost.</li>
+      </ul>
+
+      <h2>HIBERNATE</h2>
+      <p>Hibernate writes your session to a file on the drive and then turns the PC fully off. When you start it again, Windows reads the file and brings everything back.</p>
+      <ul>
+        <li>Takes longer to start, usually 10 to 30 seconds depending on the drive.</li>
+        <li>Uses no power while off.</li>
+        <li>Your session survives a power loss.</li>
+      </ul>
+
+      <h2>QUICK COMPARISON</h2>
+      <ul>
+        <li><strong>Resume speed:</strong> sleep is faster.</li>
+        <li><strong>Power use while off:</strong> sleep uses a little, hibernate uses none.</li>
+        <li><strong>Safe if power is lost:</strong> hibernate, not sleep.</li>
+        <li><strong>Disk space:</strong> hibernate needs a hidden system file on the drive (<code>hiberfil.sys</code>), sleep needs nothing.</li>
+      </ul>
+
+      <h2>WHICH ONE SHOULD YOU CHOOSE</h2>
+      <ul>
+        <li><strong>Short break (up to a few hours):</strong> sleep.</li>
+        <li><strong>Overnight or a whole day away:</strong> hibernate, especially on a laptop that is not plugged in.</li>
+        <li><strong>Falling asleep to a movie:</strong> either one with a timer. Hibernate saves a little more power, sleep is faster in the morning.</li>
+        <li><strong>PC that must not lose work if the power fails:</strong> hibernate.</li>
+      </ul>
+
+      <h2>HIBERNATE IS MISSING IN THE MENU</h2>
+      <p>In Windows 10 and 11 the Hibernate button is often hidden or the feature is turned off. Open Command Prompt as Administrator and run:</p>
+      <pre><code>powercfg /hibernate on</code></pre>
+      <p>Full instructions: <a href="enable-hibernate-windows.html">How to enable hibernate in Windows 10 and 11</a>.</p>
+
+      <h2>SET A TIMER FOR EITHER</h2>
+      <p>You can <a href="../make/sleep-30.html">make a sleep timer</a> or <a href="../make/hibernate-30.html">make a hibernate timer</a> in two minutes, or download a ready file from the <a href="../index.html">main page</a>.</p>
+    </section>
+
+    <p class="back-link"><a href="../index.html">← Back to all timers</a></p>
+    <p class="kofi-note">Was this little tool useful? Buy my cat a treat on <a href="https://ko-fi.com/mountableweapon">Ko-fi ☕</a></p>
+
+    <footer class="site-footer">
+      <a href="../index.html">Home</a>
+      <a href="../about.html">Q&amp;A / About</a>
+      <a href="../terms.html">Terms of Use</a>
+      <a href="../privacy.html">Privacy Policy</a>
+      <a href="../contact.html">Contact</a>
+    </footer>
+  </main>
+</body>
+</html>

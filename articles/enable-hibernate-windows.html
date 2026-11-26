@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How to turn on hibernate in Windows 10 and 11, show it in the power menu and fix it when it is missing.">
+  <title>How to Enable Hibernate in Windows 10 and 11 | PC Sleep Timer</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌙</text></svg>">
+</head>
+<body>
+  <main class="site instruction">
+    <header class="hero">
+      <p class="eyebrow"><a href="../index.html">PC Sleep Timer</a></p>
+      <h1 class="page-title">How to Enable Hibernate in Windows 10 and 11</h1>
+      <p class="intro">Hibernate is often turned off or hidden by default. Two steps bring it back: turn the feature on, then show the button in the power menu.</p>
+    </header>
+
+    <section class="steps">
+      <h2>STEP 1. CHECK IF HIBERNATE IS AVAILABLE</h2>
+      <p>Open Command Prompt as Administrator. Click Start, type <code>cmd</code>, right-click <strong>Command Prompt</strong> and choose <strong>Run as administrator</strong>. Then run:</p>
+      <pre><code>powercfg /a</code></pre>
+      <p>Windows lists the sleep states your PC supports. If <strong>Hibernate</strong> is in the available list, skip to step 3. If it is listed as not available, Windows also shows the reason.</p>
+
+      <h2>STEP 2. TURN HIBERNATE ON</h2>
+      <p>In the same window run:</p>
+      <pre><code>powercfg /hibernate on</code></pre>
+      <p>No message means it worked. Run <code>powercfg /a</code> again to confirm. This command also works in Windows 7.</p>
+
+      <h2>STEP 3. SHOW HIBERNATE IN THE POWER MENU</h2>
+      <ol>
+        <li>Press <code>Win + R</code>, type <code>powercfg.cpl</code> and press Enter.</li>
+        <li>Click <strong>Choose what the power buttons do</strong> on the left.</li>
+        <li>Click <strong>Change settings that are currently unavailable</strong>.</li>
+        <li>Under <strong>Shutdown settings</strong> tick <strong>Hibernate</strong>.</li>
+        <li>Click <strong>Save changes</strong>.</li>
+      </ol>
+      <p>Hibernate now appears in the Start menu under the power button.</p>
+
+      <h2>STEP 4. TEST IT</h2>
+      <p>Save your work and run:</p>
+      <pre><code>shutdown /h</code></pre>
+      <p>The PC should hibernate right away. Turn it on again and your programs should be where you left them.</p>
+
+      <h2>IF IT STILL DOES NOT WORK</h2>
+      <ul>
+        <li><strong>The hibernate file is in reduced mode.</strong> This mode supports only fast startup, not hibernate. Run <code>powercfg /h /type full</code>.</li>
+        <li><strong>Not enough disk space.</strong> Hibernate stores your session in a hidden file, <code>hiberfil.sys</code>, on the system drive. Free some space and try again.</li>
+        <li><strong>Hardware or drivers.</strong> Some PCs, virtual machines and older drivers do not support hibernate. The reason is shown by <code>powercfg /a</code>.</li>
+      </ul>
+
+      <h2>HOW TO TURN IT OFF</h2>
+      <p>To free the disk space used by the hibernate file, run:</p>
+      <pre><code>powercfg /hibernate off</code></pre>
+      <p>This also turns off Fast Startup in Windows 10 and 11.</p>
+
+      <h2>NEXT STEP</h2>
+      <p>Not sure if you want hibernate or sleep? Read <a href="sleep-vs-hibernate.html">Sleep vs Hibernate</a>. When it works, <a href="../make/hibernate-30.html">make a hibernate timer</a> or download a ready one from the <a href="../index.html">main page</a>.</p>
+    </section>
+
+    <p class="back-link"><a href="../index.html">← Back to all timers</a></p>
+    <p class="kofi-note">Was this little tool useful? Buy my cat a treat on <a href="#">Ko-fi ☕</a></p>
+
+    <footer class="site-footer">
+      <a href="../index.html">Home</a>
+      <a href="../about.html">Q&amp;A / About</a>
+      <a href="../terms.html">Terms of Use</a>
+      <a href="../privacy.html">Privacy Policy</a>
+      <a href="../contact.html">Contact</a>
+    </footer>
+  </main>
+</body>
+</html>

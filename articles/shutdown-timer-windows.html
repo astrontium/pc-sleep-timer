@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How to set a shutdown timer in Windows 7, 10 and 11 with one command, and how to cancel it.">
+  <title>How to Set a Shutdown Timer in Windows | PC Sleep Timer</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌙</text></svg>">
+</head>
+<body>
+  <main class="site instruction">
+    <header class="hero">
+      <p class="eyebrow"><a href="../index.html">PC Sleep Timer</a></p>
+      <h1 class="page-title">How to Set a Shutdown Timer in Windows</h1>
+      <p class="intro">One command is enough to turn off your PC after a set time. It works the same in Windows 7, 10 and 11.</p>
+    </header>
+
+    <section class="steps">
+      <h2>THE QUICK WAY</h2>
+      <p>Press <code>Win + R</code>, type the command below and press Enter. The PC will shut down in 30 minutes.</p>
+      <pre><code>shutdown /s /t 1800</code></pre>
+      <p>The number after <code>/t</code> is the delay in <strong>seconds</strong>. Multiply the minutes by 60 to get it:</p>
+      <ul>
+        <li>15 minutes = <code>900</code></li>
+        <li>30 minutes = <code>1800</code></li>
+        <li>1 hour = <code>3600</code></li>
+        <li>2 hours = <code>7200</code></li>
+      </ul>
+      <p>Windows confirms the timer with a short notification. After that you can close the window and keep working.</p>
+
+      <h2>HOW TO CANCEL THE TIMER</h2>
+      <p>Press <code>Win + R</code> again and run:</p>
+      <pre><code>shutdown /a</code></pre>
+      <p>This cancels a pending shutdown or restart. It only works while the countdown is still running.</p>
+
+      <h2>RESTART INSTEAD OF SHUTDOWN</h2>
+      <p>Replace <code>/s</code> with <code>/r</code>:</p>
+      <pre><code>shutdown /r /t 1800</code></pre>
+
+      <h2>WHAT ABOUT UNSAVED WORK?</h2>
+      <p>When a timer longer than zero runs out, Windows normally closes programs without asking. Anything you did not save can be lost, so save your files before you leave the PC.</p>
+
+      <h2>WHY USE A BAT FILE INSTEAD</h2>
+      <p>The command above has no visible countdown and cannot be extended. A small BAT timer shows the time left in a window, and you can press Space to start the countdown again. This is useful when you fall asleep to a video and want the PC to stay on a little longer.</p>
+      <p>You can <a href="../make/shutdown-30.html">make your own shutdown timer</a> in two minutes, or <a href="../downloads/shutdown-30.bat" download>download a ready one</a>. To change the time, see the <a href="../about.html">Q&amp;A</a>.</p>
+
+      <h2>SLEEP AND HIBERNATE</h2>
+      <p>The <code>shutdown</code> command has no switch for sleep. Hibernate (<code>/h</code>) works only immediately and ignores the timer. The sleep and hibernate timers on this site solve both problems.</p>
+    </section>
+
+    <p class="back-link"><a href="../index.html">← Back to all timers</a></p>
+    <p class="kofi-note">Was this little tool useful? Buy my cat a treat on <a href="https://ko-fi.com/mountableweapon">Ko-fi ☕</a></p>
+
+    <footer class="site-footer">
+      <a href="../index.html">Home</a>
+      <a href="../about.html">Q&amp;A / About</a>
+      <a href="../terms.html">Terms of Use</a>
+      <a href="../privacy.html">Privacy Policy</a>
+      <a href="../contact.html">Contact</a>
+    </footer>
+  </main>
+</body>
+</html>
