@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Questions and answers about PC Sleep Timer Windows BAT files.">
+  <title>Q&amp;A / About | PC Sleep Timer</title>
+<link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌙</text></svg>">
+</head>
+<body>
+  <main class="site instruction">
+    <header class="hero">
+      <p class="eyebrow"><a href="index.html">PC Sleep Timer</a></p>
+      <h1 class="page-title">Q&amp;A / About</h1>
+      <p class="intro">Information about the timers, their source code and how to use them.</p>
+    </header>
+
+    <section class="steps faq">
+      <h2>1. WHAT DOES OPEN SOURCE MEAN HERE?</h2>
+      <p>Each DIY page shows the complete BAT source code used to create that timer. You can read it, copy it, change it and make the file yourself. The downloaded BAT files are the same kind of plain-text scripts — there is no hidden executable code.</p>
+
+      <h2>2. HOW DO I CHANGE THE TIMER DURATION?</h2>
+      <p>Open the downloaded <code>.bat</code> file in a text editor (right-click it and choose Edit). Near the top, find the line <code>set "TIMER_MINUTES=30"</code> and replace <code>30</code> with the number of minutes you want. Save the file. For example, use <code>90</code> for an hour and a half.</p>
+
+      <h2>3. I WANT ONE FILE FOR EVERYTHING (SHUTDOWN / RESTART / HIBERNATE).</h2>
+      <p>Use the <a href="downloads/universal-timer.bat" download>universal timer BAT file</a>. It lets you choose Sleep, Hibernate, Shutdown or Restart, then select a duration or enter your own.</p>
+      <figure class="about-figure">
+        <img class="about-image" src="assets/universal-menu.png" alt="The universal timer main menu with Sleep, Hibernate, Shutdown, Restart and Additional options">
+        <figcaption>The main menu. Use the arrow keys to choose an action, then press Enter.</figcaption>
+      </figure>
+      <p>The four options in the main menu use a countdown displayed in the timer window. Press Space during the countdown to reset it.</p>
+      <p><strong>Additional</strong> contains different options: Shutdown and Restart timers handled by Windows itself, plus Abort all timers. These Windows-scheduled timers continue even after the timer window closes. Abort all timers cancels scheduled Windows shutdown/restart actions; it does not close countdown windows started from the main menu.</p>
+
+      <h2>4. THE PC DOESN'T HIBERNATE WHEN THE TIMER EXPIRES.</h2>
+      <p>Hibernate may be disabled or unavailable on your PC. Open Command Prompt as Administrator and run:</p>
+      <pre><code>powercfg /hibernate on</code></pre>
+      <p>To check which sleep states Windows currently supports, run:</p>
+      <pre><code>powercfg /a</code></pre>
+      <p>If Hibernate is still unavailable, your Windows configuration or hardware may not support it.</p>
+      <p>Step-by-step guide: <a href="articles/enable-hibernate-windows.html">How to enable hibernate in Windows 10 and 11</a>.</p>
+
+      <h2>5. THE PC DOESN'T GO TO SLEEP WHEN THE TIMER EXPIRES.</h2>
+      <p>First, check the sleep states available on your PC. Open Command Prompt and run:</p>
+      <pre><code>powercfg /a</code></pre>
+      <p>If Sleep is unavailable, Windows will show the reason. Check your Windows power settings and device drivers. Some systems or configurations may not support the standard Sleep state.</p>
+      <p>If the PC wakes up by itself instead: <a href="articles/pc-wakes-up-from-sleep.html">PC wakes up from sleep by itself: how to fix it</a>.</p>
+
+      <h2>6. HOW DO I CHANGE THE BORING ICON?</h2>
+      <p>Windows does not let you change a BAT file's icon directly. Instead, create a shortcut to the BAT file, then right-click the shortcut and open Properties → Shortcut → Change Icon. You can choose an icon from a file on your PC or from <code>%SystemRoot%\System32\shell32.dll</code>.</p>
+
+      <h2>7. WHAT IS THE DIFFERENCE BETWEEN SLEEP AND HIBERNATE?</h2>
+      <p><strong>Sleep</strong> keeps your session in RAM and uses a small amount of power, so the PC can resume quickly. <strong>Hibernate</strong> saves your session to the drive and then powers the PC off. It takes longer to resume, but does not need power to preserve your session.</p>
+      <p>More details: <a href="articles/sleep-vs-hibernate.html">Sleep vs hibernate: which one to use</a>.</p>
+
+      <h2>8. WHAT DO THE SHUTDOWN COMMAND OPTIONS MEAN?</h2>
+      <p>See <a href="articles/shutdown-command-windows.html">Shutdown command in Windows: all options explained</a>. To set a delay with one command, read <a href="articles/shutdown-timer-windows.html">How to set a shutdown timer in Windows</a>.</p>
+    </section>
+<p class="back-link"><a href="index.html">← Back to all timers</a></p>
+    <p class="kofi-note">Was this little tool useful? Buy my cat a treat on <a href="https://ko-fi.com/mountableweapon">Ko-fi ☕</a></p>
+<footer class="site-footer">
+      <a href="index.html">Home</a>
+      <a href="about.html">Q&amp;A / About</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="contact.html">Contact</a>
+    </footer>
+  </main>
+</body>
+</html>
